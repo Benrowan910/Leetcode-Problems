@@ -63,6 +63,7 @@
     "vector": "cpp",
     "iostream": "cpp",
     "string_view": "cpp",
-    "climits": "cpp"
+    "climits": "cpp",
+    "algorithm": "cpp"
   }
 }
